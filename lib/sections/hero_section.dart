@@ -91,7 +91,7 @@ class HeroSection extends StatelessWidget {
     final photo = _Photo(
       asset: profile.photoAsset,
       alt: 'Photo of ${profile.name}',
-      diameter: isDesktop ? 300 : 180,
+      diameter: isDesktop ? 240 : 160,
     );
 
     return Padding(
@@ -107,6 +107,7 @@ class HeroSection extends StatelessWidget {
           child: RevealOnScroll(
             child: isDesktop
                 ? Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Expanded(child: copy),
                       const SizedBox(width: 48),
@@ -158,12 +159,12 @@ class _Photo extends StatelessWidget {
           decoration: const BoxDecoration(
             gradient: RadialGradient(
               center: Alignment(0, -0.35),
-              radius: 0.95,
+              radius: 0.75,
               colors: [AppColors.border, AppColors.surface],
             ),
           ),
           child: Padding(
-            padding: EdgeInsets.only(top: diameter * 0.06),
+            padding: EdgeInsets.only(top: diameter * 0.01),
             child: Image.asset(
               asset,
               fit: BoxFit.cover,
