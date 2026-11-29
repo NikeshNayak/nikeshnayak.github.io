@@ -42,3 +42,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Private source material
+/Nikesh_Nayak_Flutter_Developer_Resume.pdf

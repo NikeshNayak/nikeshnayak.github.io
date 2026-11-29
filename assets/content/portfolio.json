@@ -1,0 +1,259 @@
+{
+  "profile": {
+    "name": "Nikesh Nayak",
+    "title": "Full Stack Flutter Developer",
+    "pitch": "I build and ship production Flutter apps — from real-time ride-hailing to offline-first kiosks.",
+    "about": "8+ years building mobile products, 6+ of them in Flutter. I take apps from first requirement call to store release — architecture, UI, APIs and the Node.js backend behind them — for startups and product teams in India, the US, Canada and the UAE.",
+    "photoAsset": "assets/images/profile_pic.png",
+    "email": "nikeshnayak10@gmail.com",
+    "githubUrl": "https://github.com/NikeshNayak",
+    "linkedinUrl": "https://www.linkedin.com/in/nikesh-nayak-5b1655191/",
+    "upworkUrl": "https://www.upwork.com/freelancers/~018d40d619cf1e7fe5",
+    "resumeUrl": "",
+    "coreStack": ["Flutter", "Dart", "BLoC", "Clean Architecture", "Firebase", "Node.js"],
+    "yearsLabel": "8+ years",
+    "availability": "Open to full-time remote roles and freelance projects.",
+    "contactNote": "Tell me about your team or the app you want to build."
+  },
+  "stats": [
+    { "value": "8+", "label": "years in mobile" },
+    { "value": "6+", "label": "years of Flutter" },
+    { "value": "4", "label": "countries of clients" },
+    { "value": "4", "label": "platforms shipped" }
+  ],
+  "projects": [
+    {
+      "id": "swyft",
+      "name": "Swyft",
+      "subtitle": "Ride-hailing platform — Rider app, Driver app & Admin panel",
+      "badge": "Featured",
+      "period": "May 2026 – Oct 2026 · Client contract",
+      "problem": "A client needed a complete on-demand ride platform: passengers booking rides, drivers accepting them, and an operations team running it all — built end-to-end by one senior developer.",
+      "built": [
+        "Rider and Driver apps in Flutter (Android & iOS) on feature-first Clean Architecture with BLoC/Cubit, get_it and auto_route.",
+        "Real-time ride lifecycle on Cloud Firestore: driver dispatch, live tracking with route polylines, ride-PIN verification, wait-time countdown and cancellations.",
+        "Booking flow with Google Places search, pick-on-map, multi-stop and scheduled rides, and fare breakdown per vehicle type.",
+        "Stripe payments with authorize-and-capture and saved cards, coupons and downloadable PDF receipts.",
+        "Driver onboarding with KYC document upload, online/offline status and an earnings dashboard.",
+        "React.js admin panel with a live driver map, driver approval, fare pricing, coupons and payouts, containerised with Docker."
+      ],
+      "result": "Delivered all three products — rider, driver and admin — as stable release builds, working directly with the client, designers and backend team. The client kept me on for their next product, Swyft Ledger.",
+      "tags": ["Flutter", "BLoC", "Clean Architecture", "Firestore", "Google Maps", "Stripe"],
+      "playStoreUrl": "",
+      "appStoreUrl": "",
+      "websiteUrl": "",
+      "diagramAsset": "assets/images/swyft_architecture.svg",
+      "diagramAlt": "Architecture: Rider and Driver Flutter apps and a React admin panel connected through a real-time Cloud Firestore and REST core, with Stripe and Google Maps."
+    },
+    {
+      "id": "event-kiosk",
+      "name": "Event Tech Platform",
+      "subtitle": "Offline-first Windows kiosk for large-scale events · Volley Biz-Tech",
+      "badge": "",
+      "period": "Oct 2025 – Apr 2026",
+      "problem": "On-site check-in and badge printing at large events had to keep working even when venue Wi-Fi didn't.",
+      "built": [
+        "Flutter Windows kiosk for attendee check-in, identification, badge validation and bulk badge printing, on Clean Architecture with BLoC.",
+        "Offline-first data layer on Isar with reactive queries and transactions.",
+        "Real-time sync with backend systems over AMQP (STOMP) and WebSocket.",
+        "PDF generation and high-throughput printing in background Dart isolates so the UI never stutters."
+      ],
+      "result": "Check-ins and printing kept running in low- or no-connectivity venues, with data syncing back once the network returned.",
+      "tags": ["Flutter Windows", "BLoC", "Isar", "Offline-first", "WebSocket", "Dart Isolates"]
+    },
+    {
+      "id": "bitebet",
+      "name": "BiteBet",
+      "subtitle": "Free-to-play sports prediction platform · Maize Lab (USA)",
+      "badge": "",
+      "period": "Jul 2024 – Jan 2026",
+      "problem": "A no-money sports betting and contests app needed a backend that could combine several third-party betting feeds and serve mobile, admin and web clients.",
+      "built": [
+        "Owned backend architecture on Node.js and MongoDB: schemas, core services and secure REST APIs.",
+        "Custom bet-assignment engine combining multiple third-party betting APIs with business rules.",
+        "Real-time updates over WebSockets and FCM push notifications.",
+        "Production deployments on AWS EC2 with Docker; deployed the Flutter Web admin panel and customer site."
+      ],
+      "result": "One backend powering the Flutter mobile apps, admin panel and customer website, deployed and maintained in production.",
+      "tags": ["Node.js", "MongoDB", "WebSockets", "AWS EC2", "Docker", "Flutter Web"]
+    },
+    {
+      "id": "food-hunt",
+      "name": "Food Hunt 24x7",
+      "subtitle": "Food delivery system — 3 apps + admin panel · Thompson, Canada",
+      "badge": "",
+      "period": "Nov 2021 – Apr 2022 · Freelance",
+      "problem": "A Canadian founder wanted a Zomato-style food delivery system for Thompson, Manitoba — customer, restaurant and delivery apps, plus the backend to run them.",
+      "built": [
+        "Three Flutter apps — Food Hunt 24x7 (customers), Restaurant Partner and Delivery Partner — and a Flutter admin panel, on MVVM with BLoC.",
+        "Node.js REST APIs on MySQL, integrated across all apps and the admin panel.",
+        "Google Maps routing and distance APIs, phone authentication, push notifications and Stripe payments."
+      ],
+      "result": "Designed, built and delivered the full system in about 5 months; the apps went live on Google Play and the App Store.",
+      "tags": ["Flutter", "BLoC", "Node.js", "MySQL", "Google Maps", "Stripe"],
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=com.foodhunt24x7.foodhunt24x7",
+      "appStoreUrl": "https://apps.apple.com/ca/app/food-hunt-247/id1612839969"
+    },
+    {
+      "id": "torno",
+      "name": "Torno",
+      "subtitle": "Competitive gaming platform · One Game Inc. (USA)",
+      "badge": "",
+      "period": "Jul 2024 – Mar 2025",
+      "problem": "A competitive gaming product (in the vein of WinZO and MPL) needed engaging mobile apps that could host many different games in one place.",
+      "built": [
+        "Led the mobile team building the Flutter app for Android and iOS with GetX.",
+        "Embedded Unity and HTML games inside the Flutter app for a seamless in-app experience.",
+        "Integrated Firebase (Firestore, FCM, Crashlytics, Remote Config), Branch.io deep links, Google AdMob and Meta Audience Network."
+      ],
+      "result": "Shipped a single app experience that hosts native Unity and web games, with analytics, deep linking and ad monetisation built in.",
+      "tags": ["Flutter", "GetX", "Unity", "Firebase", "Branch.io", "AdMob"]
+    },
+    {
+      "id": "swyft-ledger",
+      "name": "Swyft Ledger",
+      "subtitle": "Billing & invoicing platform for transport vendors",
+      "badge": "Current",
+      "period": "Oct 2026 – Present · Client contract",
+      "problem": "A transport broker was reconciling taxi receipts from many vendors by hand before invoicing clients and posting to accounting.",
+      "built": [
+        "Receipt capture where vendors photograph taxi chits and Google Cloud Vision OCR auto-fills 13 fields, with a custom parser and manual-correction fallback.",
+        "Full project lifecycle from Open to Closed with flat + percentage broker fees, fee snapshots and tamper-proof locked projects.",
+        "Themed PDF invoices with Puppeteer, CSV/Excel exports and Microsoft Dynamics GP payables macros accurate to the cent.",
+        "Secure REST APIs (email-OTP login, JWT sessions, role-based access, audit logging) tested with Jest and Supertest."
+      ],
+      "result": "In progress — React.js and Node.js/MongoDB, built for the same client after Swyft.",
+      "tags": ["React.js", "Node.js", "MongoDB", "Cloud Vision OCR", "Puppeteer", "Jest"]
+    }
+  ],
+  "moreWork": [
+    { "name": "Sahl", "description": "Restaurant POS — waitstaff mobile app; mentored the team.", "tags": ["Flutter", "GetX", "Firebase"] },
+    { "name": "Repair Pro", "description": "Dubai home-repair services — customer and worker apps plus Node.js APIs.", "tags": ["Flutter", "Node.js", "Twilio"] },
+    { "name": "Mataji Fashion", "description": "Fabric e-commerce for Surat sellers — app, website and admin panel.", "tags": ["Flutter", "BLoC", "PHP"] }
+  ],
+  "experience": [
+    {
+      "role": "Sr. Full Stack Developer (Contract)",
+      "company": "Swyft — Swyft Ledger",
+      "period": "Oct 2026 – Present",
+      "location": "Remote",
+      "summary": "Building a billing and invoicing platform in React.js and Node.js/MongoDB for a returning client.",
+      "highlights": [
+        "OCR receipt capture that auto-fills 13 fields from a photo.",
+        "Invoice PDFs, Excel exports and accounting macros accurate to the cent."
+      ]
+    },
+    {
+      "role": "Sr. Flutter Developer (Contract)",
+      "company": "Swyft",
+      "period": "May 2026 – Oct 2026",
+      "location": "Remote",
+      "summary": "Designed and built a complete ride-hailing platform: Rider app, Driver app and React admin panel.",
+      "highlights": [
+        "Real-time dispatch and live tracking on Firestore and Google Maps.",
+        "Stripe payments, KYC onboarding and an earnings dashboard."
+      ]
+    },
+    {
+      "role": "Sr. Flutter Developer",
+      "company": "Volley Biz-Tech",
+      "period": "Oct 2025 – Apr 2026",
+      "location": "Remote · Bengaluru, India",
+      "summary": "Flutter Windows kiosk and event management app for on-site operations at large events.",
+      "highlights": [
+        "Offline-first Isar data layer that kept check-ins running without network.",
+        "Real-time sync over AMQP/WebSocket; Agile delivery in Jira and GitHub."
+      ]
+    },
+    {
+      "role": "Sr. Full Stack Flutter Developer (Part-time)",
+      "company": "Maize Lab",
+      "period": "Jul 2024 – Jan 2026",
+      "location": "Remote · Ann Arbor, USA",
+      "summary": "Led backend planning and implementation for BiteBet.",
+      "highlights": [
+        "Node.js/MongoDB backend and bet-assignment engine over multiple third-party APIs.",
+        "Production on AWS EC2 with Docker."
+      ]
+    },
+    {
+      "role": "Sr. Flutter Developer",
+      "company": "One Game Inc.",
+      "period": "Jul 2024 – Mar 2025",
+      "location": "Remote · Delaware, USA",
+      "summary": "Led the mobile team for Torno, a competitive gaming platform.",
+      "highlights": [
+        "Embedded Unity and HTML games inside the Flutter app.",
+        "Firebase, Branch.io and ad SDK integrations."
+      ]
+    },
+    {
+      "role": "Team Lead — Full Stack Flutter Developer",
+      "company": "IGenerate Technology",
+      "period": "Jan 2022 – Apr 2024",
+      "location": "Remote · Ahmedabad, India",
+      "summary": "Led company products and client projects including the Sahl restaurant POS and Repair Pro apps.",
+      "highlights": [
+        "Mentored junior developers on the team.",
+        "Built Node.js APIs and integrated Firebase, Google Maps and Twilio SMS."
+      ]
+    },
+    {
+      "role": "Full Stack Flutter Developer (Freelance)",
+      "company": "Independent",
+      "period": "Apr 2021 – Dec 2021",
+      "location": "Remote · clients in Canada and India",
+      "summary": "Delivered custom apps, websites and admin panels directly for clients, including Food Hunt and Mataji Fashion.",
+      "highlights": [
+        "Gathered requirements directly from clients and owned delivery end-to-end."
+      ]
+    },
+    {
+      "role": "Sr. Full Stack Flutter Developer",
+      "company": "Point of Sell Digitech",
+      "period": "Oct 2020 – Mar 2021",
+      "location": "Nadiad, India",
+      "summary": "Led development of a multi-vendor e-commerce platform.",
+      "highlights": []
+    }
+  ],
+  "earlyCareer": "Early career (2018 – 2020): Android developer and trainer — built an OCR-based identity-verification Android SDK at Azine Technologies and taught Android, Java and C/C++ at Tops Technologies and Edutech Academy.",
+  "education": "B.E. Computer Engineering, GTU (2014 – 2018)",
+  "skills": [
+    { "name": "Mobile", "skills": ["Flutter", "Dart", "Android (Kotlin, Java)", "iOS", "Flutter Web", "Flutter Windows"] },
+    { "name": "State & Architecture", "skills": ["BLoC / Cubit", "Riverpod", "Provider", "GetX", "Clean Architecture", "MVVM", "get_it", "auto_route"] },
+    { "name": "Backend & Web", "skills": ["Node.js", "Express", "MongoDB", "MySQL", "REST APIs", "WebSockets", "JWT", "React.js", "Redux Toolkit"] },
+    { "name": "Firebase & Cloud", "skills": ["Firestore", "Auth", "Cloud Messaging", "Cloud Functions", "Crashlytics", "Remote Config", "AWS EC2", "Docker"] },
+    { "name": "Maps, Payments & Data", "skills": ["Google Maps SDK", "Places & Directions", "Stripe", "Razorpay", "Isar", "SQLite", "Offline-first"] },
+    { "name": "Tools & Practices", "skills": ["Git", "Jira", "Figma", "Postman", "CI/CD", "Unit & integration testing", "Code reviews", "Agile / Scrum"] }
+  ],
+  "howIWork": [
+    { "title": "Requirements first", "body": "I talk directly with clients and product managers, ask the awkward questions early, and turn goals into a scoped, agreed plan." },
+    { "title": "Visible progress", "body": "Regular demos, short written updates and a clean Jira/GitHub trail — you always know what's done and what's next." },
+    { "title": "Across time zones", "body": "I've shipped remotely for teams in the US, Canada and the UAE, overlapping working hours where it matters." },
+    { "title": "Code that lasts", "body": "Clean Architecture, BLoC, tests and code reviews — and I've mentored junior developers to keep the bar high." }
+  ],
+  "testimonials": [
+    {
+      "name": "Pontus Calais",
+      "project": "Fight On Time",
+      "quote": "Nikesh have been top class to work with. He took care of every obstacle immediately and was always on the line if we needed him. He is a hard working developer and understood our vision for the application fast. We will work with him in the future and would definitely recommend him to others.",
+      "pullQuote": "Always on the line if we needed him — understood our vision for the application fast.",
+      "photoAsset": "assets/images/pontus_calais.jpeg"
+    },
+    {
+      "name": "Biren Patel",
+      "project": "Food Hunt",
+      "quote": "He is very good developer and my apps are successfully running on the market right now. He is very fast in the software development. It took just 4-5 months for him to develop whole food delivery system. Quick understandability of client's goal that what client wants. I will definitely work with him more in future & recommend him to others.",
+      "pullQuote": "My apps are successfully running on the market right now.",
+      "photoAsset": ""
+    },
+    {
+      "name": "Harish Rajput",
+      "project": "Mataji Fashion",
+      "quote": "Good Job Nikesh. We are very satisfies with your work & your efforts to our project. You are very professional at your work. We will definitely work you more in future.",
+      "pullQuote": "You are very professional at your work.",
+      "photoAsset": ""
+    }
+  ]
+}

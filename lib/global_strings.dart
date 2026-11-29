@@ -1,5 +1,0 @@
-class GlobalStrings {
-  static String aboutUsText1 = "My journey was started as a Python Programmer, I was used to develop android apps using python with kivy framework at start of academics. After that I moved to Android Studio and start developing the own android apps with some unique ideas, after completing my bachelors I worked as Android Python Trainer/Developer in firms named Edutech Academy & Tops Technologies. Even when I was working as a Trainer, I used to work as a Freelancer.";
-  static String aboutUsText2 = "In the year of 2020, there was lockdown due to Covid-19 so in that period time I started learning Flutter from Udemy, the course was of Academind by Maximilian Schwarzmüller. After I started developing the apps in Flutter and actually I liked flutter very much since its released in 2018. I work hard and now till yet I have developed more than 15+ apps in Flutter. I think that Flutter is one stop solution for cross-platform software development in the current market state.";
-
-}
