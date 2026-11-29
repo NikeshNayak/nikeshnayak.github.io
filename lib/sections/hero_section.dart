@@ -151,9 +151,8 @@ class _Photo extends StatelessWidget {
         ],
       ),
       child: ClipOval(
-        // The photo is a transparent cut-out: a soft lit backdrop makes it
-        // read as a studio portrait, and top alignment keeps the face in the
-        // upper-middle of the circle instead of cropping the hair.
+        // The backdrop shows only while the photo loads (or behind a
+        // transparent cut-out); top alignment keeps the face in the circle.
         child: DecoratedBox(
           key: const ValueKey('hero-photo-backdrop'),
           decoration: const BoxDecoration(
@@ -163,8 +162,7 @@ class _Photo extends StatelessWidget {
               colors: [AppColors.border, AppColors.surface],
             ),
           ),
-          child: Padding(
-            padding: EdgeInsets.only(top: diameter * 0.01),
+          child: SizedBox.expand(
             child: Image.asset(
               asset,
               fit: BoxFit.cover,
