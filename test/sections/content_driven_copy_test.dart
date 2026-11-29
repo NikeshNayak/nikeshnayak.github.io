@@ -46,4 +46,16 @@ void main() {
     final img = t.widget<Image>(find.byType(Image).first);
     expect(img.semanticLabel, 'Photo of ${realContent().profile.name}');
   });
+
+  testWidgets('profile photo is framed from the top with a backdrop', (t) async {
+    await pumpHome(t);
+    final img = t.widget<Image>(find.byType(Image).first);
+    expect(img.alignment, Alignment.topCenter);
+    expect(img.fit, BoxFit.cover);
+    final backdrop = find.ancestor(
+      of: find.byType(Image).first,
+      matching: find.byKey(const ValueKey('hero-photo-backdrop')),
+    );
+    expect(backdrop, findsOneWidget);
+  });
 }
