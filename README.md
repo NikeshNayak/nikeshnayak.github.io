@@ -37,3 +37,17 @@ One-time setup:
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --hide-scrollbars \
   --window-size=1200,630 --screenshot="$PWD/web/og-image.png" "file://$PWD/tool/og_image.html"
 ```
+
+## Favicon and app icons
+
+`web/favicon.png` and `web/icons/*` are your whole profile photo in a ringed circle, generated from `tool/favicon.html`:
+
+```bash
+CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+OPTS="--headless --force-device-scale-factor=1 --hide-scrollbars --default-background-color=00000000 --window-size=512,512"
+"$CHROME" $OPTS --screenshot=/tmp/icon.png "file://$PWD/tool/favicon.html"
+"$CHROME" $OPTS --screenshot=/tmp/icon-mask.png "file://$PWD/tool/favicon.html?maskable"
+sips -z 64 64 /tmp/icon.png --out web/favicon.png
+sips -z 192 192 /tmp/icon.png --out web/icons/Icon-192.png && cp /tmp/icon.png web/icons/Icon-512.png
+sips -z 192 192 /tmp/icon-mask.png --out web/icons/Icon-maskable-192.png && cp /tmp/icon-mask.png web/icons/Icon-maskable-512.png
+```

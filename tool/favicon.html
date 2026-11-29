@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<!-- Source for web/favicon.png and web/icons/*: the whole profile photo in
+     a circle with the site's gradient ring. Render at 512x512 with
+     headless Chrome; add ?maskable for the full-bleed square variant. See README.md. -->
+<html><head><meta charset="utf-8"><style>
+  html,body{margin:0;width:512px;height:512px;overflow:hidden;background:transparent}
+  .ring{width:512px;height:512px;box-sizing:border-box;padding:18px;border-radius:50%;
+        background:linear-gradient(135deg,#38BDF8,#818CF8)}
+  .photo{width:100%;height:100%;border-radius:50%;overflow:hidden;background:#fff;position:relative}
+  .photo img{position:absolute;width:100%;height:100%;left:0;top:0;object-fit:cover}
+  .maskable .ring{border-radius:0;padding:0;background:#fff}
+  .maskable .photo{border-radius:0}
+</style></head><body>
+  <div class="ring"><div class="photo"><img src="../assets/images/profile_pic.jpg" alt=""></div></div>
+  <script>if (location.search.includes('maskable')) document.body.className = 'maskable';</script>
+</body></html>
